@@ -27,6 +27,8 @@ Designed with a modern React dashboard and modular architecture, CodePilot AI ca
 
 ---
 
+<img width="955" height="409" alt="Image" src="https://github.com/user-attachments/assets/3ba2d0d0-309a-403f-bc71-48f3886b592c" />
+
 # 🎯 Features
 
 ## 🤖 ADK Multi-Agent System
