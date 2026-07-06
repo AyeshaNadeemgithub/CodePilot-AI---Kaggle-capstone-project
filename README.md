@@ -27,7 +27,8 @@ Designed with a modern React dashboard and modular architecture, CodePilot AI ca
 
 ---
 
-<img width="955" height="409" alt="Image" src="https://github.com/user-attachments/assets/3ba2d0d0-309a-403f-bc71-48f3886b592c" />
+<img width="957" height="410" alt="Image" src="https://github.com/user-attachments/assets/242fd266-f033-4f04-b970-e381167d79e6" />
+
 
 # 🎯 Features
 
